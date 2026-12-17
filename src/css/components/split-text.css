@@ -1,0 +1,31 @@
+.split-parent {
+  display: inline-block;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow: visible;
+}
+
+.split-parent.split-clipped {
+  overflow: hidden;
+}
+
+.split-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.split-char {
+  display: inline-block;
+  white-space: pre;
+}
+
+.split-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.split-parent[data-split-state="pending"] .split-char,
+.split-parent[data-split-state="pending"] .split-word {
+  opacity: 0;
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta
+    name="description"
+    content="Projetos de João Vitor (Jotave) — HashMax, Ateliê do Sorriso e Finanças Pessoais."
+  />
+  <meta name="theme-color" content="#f2f1ea" />
+  <link rel="icon" href="../assets/favicon/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="../assets/favicon/site.webmanifest" />
+  <title>Projetos — Jotave · João Vitor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Archivo:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../src/css/common.css" />
+  <link rel="stylesheet" href="../src/css/pages/projects.css" />
+</head>
+<body class="theme-paper" data-page="projects" data-base="..">
+  <div data-include="../src/components/icons.html"></div>
+  <div data-include="../src/components/header.html"></div>
+
+  <main>
+    <section class="page-section paper" id="projects">
+      <div class="wrap">
+        <header class="projects-header">
+          <p class="kicker">#03 · Projetos</p>
+          <h1 class="page-title">Obras em <em>azul profundo</em></h1>
+          <p class="lead projects-lead">
+            Sistemas em produção, projetos acadêmicos e ferramentas pessoais construídas do zero.
+          </p>
+
+          <div class="projects-controls">
+            <div
+              class="projects-filters"
+              id="projectsFilters"
+              role="toolbar"
+              aria-label="Filtrar projetos por categoria"
+            ></div>
+            <p class="projects-count" id="projectsCount" aria-live="polite"></p>
+          </div>
+        </header>
+
+        <div class="projects" id="projectsGrid" data-count="0"></div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="../src/components/footer.html"></div>
+
+  <script type="module" src="../src/js/pages/projects.js"></script>
+</body>
+</html>

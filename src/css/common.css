@@ -1,0 +1,12 @@
+/* Base */
+@import "./base/variables.css";
+@import "./base/reset.css";
+@import "./base/layout.css";
+
+/* Componentes compartilhados */
+@import "./components/buttons.css";
+@import "./components/navbar.css";
+@import "./components/footer.css";
+
+/* Acessibilidade e movimento */
+@import "./base/motion.css";

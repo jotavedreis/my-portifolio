@@ -1,0 +1,151 @@
+.cv {
+  background: linear-gradient(180deg, var(--blue) 0%, var(--blue-deep) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.cv .rays {
+  inset: -30% -20%;
+  opacity: 0.4;
+}
+
+.cv .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 64px;
+  margin-top: 52px;
+  align-items: start;
+}
+
+.timeline {
+  border-top: 1px solid var(--line);
+}
+
+.t-item {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 24px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.t-when {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #b9b9ff;
+  padding-top: 8px;
+}
+
+.t-item h3 {
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.t-item p {
+  margin: 8px 0 0;
+  color: var(--mist);
+  line-height: 1.65;
+  font-size: 15px;
+  max-width: 520px;
+}
+
+.skills h3 {
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 18px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0 0 34px;
+  padding: 0;
+  list-style: none;
+}
+
+.chips li {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 10px 17px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.open-note {
+  border: 1px solid var(--line);
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.open-note .dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #3ddc84;
+  margin-right: 9px;
+  box-shadow: 0 0 0 5px rgba(61, 220, 132, 0.18);
+}
+
+.open-note strong {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.open-note p {
+  color: var(--mist);
+  line-height: 1.65;
+  font-size: 15px;
+  margin: 12px 0 20px;
+}
+
+@media (max-width: 900px) {
+  .cv-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .t-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 22px 0;
+  }
+
+  .t-when {
+    padding-top: 0;
+  }
+
+  .t-item h3 {
+    font-size: 26px;
+  }
+
+  .skills h3 {
+    font-size: 28px;
+  }
+
+  .chips li {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .open-note {
+    padding: 20px;
+  }
+}

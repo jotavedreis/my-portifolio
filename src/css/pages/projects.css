@@ -1,0 +1,285 @@
+.projects-header {
+  text-align: center;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.projects-lead {
+  margin: 18px auto 0;
+  text-align: center;
+}
+
+.projects-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 38px;
+}
+
+.projects-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid #b9b7ec;
+  background: transparent;
+  color: #3a3ab0;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease,
+    transform 160ms var(--ease-out);
+}
+
+.filter-btn:active {
+  transform: scale(0.97);
+}
+
+.filter-btn:focus-visible {
+  outline: 2px solid var(--blue-ink);
+  outline-offset: 3px;
+}
+
+.filter-btn .filter-count {
+  font-size: 11px;
+  opacity: 0.72;
+}
+
+.filter-btn.active {
+  background: var(--blue-ink);
+  border-color: var(--blue-ink);
+  color: var(--white);
+}
+
+.filter-btn.active .filter-count {
+  opacity: 0.85;
+}
+
+.projects-count {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #5555d8;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 36px;
+  margin-top: 48px;
+}
+
+.project {
+  flex: 0 1 356px;
+  width: 100%;
+  max-width: 380px;
+  border-top: 2px solid var(--blue-ink);
+  padding-top: 22px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+
+.projects[data-count="1"] .project {
+  flex-basis: 460px;
+  max-width: 460px;
+}
+
+.projects[data-count="2"] .project {
+  flex-basis: 410px;
+  max-width: 420px;
+}
+
+.project-enter {
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+  animation: projectEnter 240ms var(--ease-out) var(--enter-delay, 0ms) forwards;
+}
+
+@keyframes projectEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.project .num {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  color: #5555d8;
+}
+
+.project .duo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  margin: 18px 0 22px;
+}
+
+.project .duo img {
+  transition: transform 280ms var(--ease-out);
+}
+
+.project h3 {
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.05;
+}
+
+.project p {
+  color: #23237a;
+  line-height: 1.7;
+  font-size: 15px;
+  margin: 12px 0 0;
+  flex: 1;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+}
+
+.tags li {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 1px solid #b9b7ec;
+  border-radius: 999px;
+  padding: 7px 12px;
+  color: #3a3ab0;
+}
+
+.project-link {
+  margin-top: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--blue-ink);
+  padding: 10px 6px;
+  transition: transform 160ms var(--ease-out);
+}
+
+.project-link:active {
+  transform: scale(0.97);
+}
+
+.project-link .arrow {
+  transition: transform 200ms var(--ease-out);
+}
+
+.project-status {
+  margin-top: 22px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #5555d8;
+  padding: 10px 6px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .filter-btn:not(.active):hover {
+    border-color: var(--blue-ink);
+    color: var(--blue-ink);
+    background: rgba(7, 7, 168, 0.06);
+  }
+
+  .project:hover .duo img {
+    transform: scale(1.03);
+  }
+
+  .project-link:hover .arrow {
+    transform: translate(3px, -3px);
+  }
+}
+
+@media (max-width: 900px) {
+  .projects {
+    gap: 48px;
+    margin-top: 36px;
+  }
+
+  .project,
+  .projects[data-count="1"] .project,
+  .projects[data-count="2"] .project {
+    flex: 0 1 540px;
+    max-width: 540px;
+  }
+
+  .project .duo {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 640px) {
+  .projects-controls {
+    margin-top: 28px;
+  }
+
+  .projects-filters {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 9px 14px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+
+  .project h3 {
+    font-size: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-enter {
+    transform: none;
+    animation: projectFade 180ms ease forwards;
+  }
+
+  @keyframes projectFade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}

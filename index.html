@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta
+    name="description"
+    content="Portfólio de João Vitor (Jotave) — estudante de Engenharia de Software na UEPA, foco em backend e cloud. Projetos, currículo e redes sociais."
+  />
+  <meta name="theme-color" content="#03038f" />
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/favicon/site.webmanifest" />
+  <title>Jotave — João Vitor · Engenharia de Software</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Archivo:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="src/css/common.css" />
+  <link rel="stylesheet" href="src/css/components/split-text.css" />
+  <link rel="stylesheet" href="src/css/pages/home.css" />
+</head>
+<body data-page="home" data-base=".">
+  <div data-include="src/components/icons.html"></div>
+  <div data-include="src/components/header.html"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="rays" aria-hidden="true"></div>
+
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><b>João Vitor</b> · Engenharia de Software · UEPA</p>
+          <h1 class="script" id="heroTitle">Jotave</h1>
+          <p class="hero-text">
+            Estudante de Engenharia de Software, técnico em informática e construtor em público como
+            <a href="https://www.instagram.com/jotavetechz">@jotavetechz</a>.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="pages/projects.html">Ver projetos</a>
+            <a class="btn btn-ghost" href="pages/resume.html">Currículo</a>
+          </div>
+
+          <div class="hero-social">
+            <span>Redes</span>
+            <a
+              class="icon-btn"
+              href="https://www.linkedin.com/in/joaovitor-reis"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn de João Vitor"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+            </a>
+            <a
+              class="icon-btn"
+              href="https://github.com/jotavedreis"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub de João Vitor"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>
+            </a>
+            <a
+              class="icon-btn"
+              href="https://www.instagram.com/jotavetechz"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram @jotavetechz"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="frame" id="heroFrame">
+            <img
+              src="assets/images/SamuraiJotave.jpg"
+              alt="Ilustração de samurai com armadura ornamentada e katana sobre fundo azul"
+              fetchpriority="high"
+            />
+          </div>
+          <figcaption>
+            <span>Ananindeua · Pará</span>
+            <span>Backend &amp; Cloud</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <a class="scroll-hint" href="pages/about.html">Sobre</a>
+    </section>
+  </main>
+
+  <div data-include="src/components/footer.html"></div>
+
+  <script type="module" src="src/js/pages/home.js"></script>
+</body>
+</html>
